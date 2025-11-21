@@ -1,0 +1,11 @@
+condition_code,condition_name_it,primary_specialist_label,gravity_G,integrative_specialists_labels,overlap_F
+affaticamento_persistente,Affaticamento persistente,Endocrinologo,0.7,"Nutrizionista, Psicologo",0.6
+dolore_pelvico,Dolore pelvico,Endocrinologo,0.8,"Ginecologo, Fisiatra, Fisioterapista, Ostetrica",0.75
+ovaio_policistico_pcos,Ovaio policistico (PCOS),Endocrinologo,0.9,"Nutrizionista, Ginecologo",0.85
+irregolarita_mestruale,Irregolarità mestruale,Endocrinologo,0.8,"Ginecologo, Nutrizionista",0.7
+diabete,Diabete,Endocrinologo,0.85,"Nutrizionista, Fisiatra",0.8
+sindrome_metabolica,Sindrome metabolica,Endocrinologo,0.8,"Nutrizionista, Fisiatra",0.8
+tiroide_ipotiroidismo,Tiroide (Ipotiroidismo),Endocrinologo,0.9,Nutrizionista,0.6
+infertilita,Infertilità,Endocrinologo,0.85,"Ginecologo, Ostetrico",0.8
+osteoporosi,Osteoporosi,Endocrinologo,0.85,"Ortopedico, Fisiatra",0.85
+identita_di_genere,Identità di genere,Endocrinologo,0.95,"Psicologo, Ginecologo",0.9

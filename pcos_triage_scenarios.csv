@@ -1,0 +1,7 @@
+scenario_code,id_in_sheet,text_it,endocrinologia_flag,ginecologia_flag,entrambe_flag,note
+PCOS_A01,A01,Irregolarità ciclo senza altri sintomi,NO,SI,NO,
+PCOS_A02,A02,Irregolarità + acne/peso/peli/stanchezza,SI,SI,SI,
+PCOS_A03,A03,Brufoli e peli senza problemi mestruali,SI,NO,NO,
+PCOS_A04,A04,Infertilità,SI,SI,SI,
+PCOS_A05,A05,Ciclo regolare + aumento peso/affaticamento,NO,SI,NO,
+PCOS_A06,A06,Dolori mestruali intensi o invalidanti,SI,SI,SI,

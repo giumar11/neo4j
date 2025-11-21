@@ -1,0 +1,79 @@
+question_code,sheet,id_in_sheet,text_it,keywords_it,category_it,subcategory_it,target_specialist_label,weight,weight_calc
+END_E1,Endocrinologia,E1,Hai notato che il tuo ciclo mestruale arriva molto in ritardo o salta alcuni mesi senza una causa chiara?,Irregolarità mestruale; Amenorrea,Ciclo mestruale,Ormoni,Endocrinologo,0.8,0.78
+END_E2,Endocrinologia,E2,"Hai notato cambiamenti nel tuo ciclo mestruale dopo un periodo di forte stress, dieta, aumento o perdita di peso?",Ciclo irregolare; Amenorrea,Ciclo mestruale,Ormoni,Endocrinologo,0.7,0.82
+END_E3,Endocrinologia,E3,"Hai molti brufoli concentrati su mento, mascella o petto, anche se non sei adolescente?",Acne; Squilibrio ormonale,Ovaio policistico,Ormoni,Endocrinologo,0.9,0.81
+END_E4,Endocrinologia,E4,"Hai notato un'eccessiva crescita di peli su viso, petto, pancia o schiena?",Irutismo; Squilibrio ormonale,Ovaio policistico,Ormoni,Endocrinologo,0.9,0.75
+END_E5,Endocrinologia,E5,"Hai preso peso senza cambiare alimentazione o stile di vita, soprattutto intorno al girovita?",Aumento di peso; Squilibrio ormonale,Ovaio policistico,Ormoni,Endocrinologo,0.8,0.85
+END_E6,Endocrinologia,E6,Hai spesso freddo anche quando le altre persone non lo sentono?,Ipotiroidismo; Affaticamento,Tiroide,Ormoni,Endocrinologo,0.8,0.77
+END_E7,Endocrinologia,E7,Hai notato un inspiegabile aumento o perdita di peso?,Ipotiroidismo; Ipertiroidismo; Squilibrio ormonale,Tiroide,Ormoni,Endocrinologo,0.7,0.73
+END_E8,Endocrinologia,E8,Hai difficoltà a rimanere incinta anche dopo diversi tentativi?,Infertilità; Problemi ovulatori,Fertilità,Ormoni,Endocrinologo,0.9,0.79
+END_E9,Endocrinologia,E9,Hai provato molte diete diverse ma non riesci a perdere peso o lo riprendi velocemente?,Metabolismo lento; Sindrome metabolica,Metabolismo,Disturbi metabolici,Endocrinologo,0.8,0.81
+END_E10,Endocrinologia,E10,Hai già una diagnosi psichiatrica di disforia di genere?,Disforia di genere; Terapia ormonale,Identità di genere,Ormoni,Endocrinologo,0.95,0.83
+END_E11,Endocrinologia,E11,Hai notato che il tuo ciclo mestruale arriva molto in ritardo o salta alcuni mesi senza una causa chiara?,Amenorrea; Irregolarità mestruale,Ciclo mestruale,Ormoni,Endocrinologo,0.9,0.77
+END_E12,Endocrinologia,E12,"Ti capita di avere cicli molto irregolari, troppo ravvicinati o troppo distanziati tra loro?",Irregolarità mestruale,Ciclo mestruale,Ormoni,Endocrinologo,0.8,0.76
+END_E13,Endocrinologia,E13,Hai un ciclo che dura molti giorni (più di 8) o è molto abbondante al punto da limitarti nelle attività quotidiane?,Menorragia; Ciclo abbondante,Ciclo mestruale,Ormoni,Endocrinologo,0.7,0.73
+END_E14,Endocrinologia,E14,"Hai notato cambiamenti nel tuo ciclo mestruale dopo un periodo di forte stress, dieta, aumento o perdita di peso?",Ciclo irregolare; Squilibrio ormonale,Ciclo mestruale,Ormoni,Endocrinologo,0.75,0.79
+END_E15,Endocrinologia,E15,Hai mai fatto un test di gravidanza negativo ma il ciclo continua a non arrivare da settimane o mesi?,Amenorrea,Ciclo mestruale,Ormoni,Endocrinologo,0.85,0.8
+END_E16,Endocrinologia,E16,"Ti capita di avere molti brufoli concentrati su mento, mascella o petto (anche se non sei adolescente)?",Acne; Squilibrio ormonale,Ovaio policistico,Ormoni,Endocrinologo,0.9,0.81
+END_E17,Endocrinologia,E17,"Noti crescita di peli su viso, petto, pancia o schiena?",Irutismo; Squilibrio ormonale,Squilibri androgeni (Ovaio policistico?),Ormoni,Endocrinologo,0.9,0.71
+END_E18,Endocrinologia,E18,"Hai preso peso senza cambiare alimentazione o stile di vita, soprattutto intorno al girovita?",Aumento di peso; PCOS,Ovaio policistico,Ormoni,Endocrinologo,0.85,0.8
+END_E19,Endocrinologia,E19,Ti senti spesso molto stanca anche se hai dormito a sufficienza?,Affaticamento; Squilibrio ormonale,Disfunzioni ormonali,Ormoni,Endocrinologo,0.8,0.75
+END_E20,Endocrinologia,E20,Ti capita di avere difficoltà a concentrarti o sbalzi di umore forti durante il mese?,Sbalzi ormonali; PCOS,Disfunzioni ormonali,Ormoni,Endocrinologo,0.8,0.82
+END_E21,Endocrinologia,E21,Hai difficoltà a rimanere incinta e ti hanno detto che potrebbe essere legato all’ovulazione?,Infertilità; PCOS,Ovaio policistico,Ormoni,Endocrinologo,0.9,0.77
+END_E22,Endocrinologia,E22,Hai spesso freddo anche quando le altre persone non lo sentono?,Ipotiroidismo,Tiroide,Ormoni,Endocrinologo,0.9,0.77
+END_E23,Endocrinologia,E23,"Ti senti rallentata, hai difficoltà ad alzarti al mattino e senti il corpo “pesante”?",Ipotiroidismo,Tiroide,Ormoni,Endocrinologo,0.85,0.77
+END_E24,Endocrinologia,E24,Hai notato un inspiegabile aumento o perdita di peso?,Ipertiroidismo; Ipotiroidismo,Tiroide,Ormoni,Endocrinologo,0.8,0.8
+END_E25,Endocrinologia,E25,"Ti capita di sentirti agitata, ansiosa, con il cuore che batte forte anche senza motivo?",Ipertiroidismo,Tiroide,Ormoni,Endocrinologo,0.8,0.79
+END_E26,Endocrinologia,E26,Hai notato gonfiore al collo o una sensazione di nodo alla gola?,Gozzo; Tiroide,Tiroide,Ormoni,Endocrinologo,0.85,0.81
+END_E27,Endocrinologia,E27,"Hai spesso molta sete e vai in bagno a urinare molto frequentemente, anche durante la notte?",Polidipsia; Poliuria; Diabete,Diabete e metabolismo,Ormoni,Endocrinologo,0.9,0.79
+END_E28,Endocrinologia,E28,"Hai notato un aumento di fame improvviso e frequente, ma continui a perdere peso senza motivo?",Aumento di fame; Perdita di peso; Diabete,Diabete e metabolismo,Ormoni,Endocrinologo,0.85,0.86
+END_E29,Endocrinologia,E29,"Ti senti spesso stanca, debole o con difficoltà di concentrazione anche se hai dormito bene?",Stanchezza; Diabete; Metabolismo,Diabete e metabolismo,Ormoni,Endocrinologo,0.8,0.82
+END_E30,Endocrinologia,E30,Hai mai avuto episodi di vista offuscata o di sensazione di testa leggera?,Vista offuscata; Diabete,Diabete e metabolismo,Ormoni,Endocrinologo,0.8,0.78
+END_E31,Endocrinologia,E31,Hai mai fatto delle analisi del sangue e ti è stato detto che hai la glicemia alta?,Glicemia alta; Diabete,Diabete e metabolismo,Ormoni,Endocrinologo,0.9,0.83
+END_E32,Endocrinologia,E32,Hai mai avuto delle ferite che impiegano molto tempo a guarire?,Ferite lente a guarire; Diabete,Diabete e metabolismo,Ormoni,Endocrinologo,0.85,0.75
+END_E33,Endocrinologia,E33,Noti cambiamenti nel tuo umore senza motivo apparente?,Sbalzi d'umore; Squilibrio ormonale,Squilibri ormonali,Ormoni,Endocrinologo,0.75,0.75
+END_E34,Endocrinologia,E34,"Ti capita di avere sudorazione eccessiva, palpitazioni o tremori inspiegabili?",Sudorazione; Palpitazioni; Squilibrio ormonale,Squilibri ormonali,Ormoni,Endocrinologo,0.8,0.81
+END_E35,Endocrinologia,E35,Noti un aumento o una perdita di appetito che non dipende da quello che mangi?,Aumento di appetito; Perdita di appetito; Squilibrio ormonale,Squilibri ormonali,Ormoni,Endocrinologo,0.75,0.79
+END_E36,Endocrinologia,E36,Ti capita di svegliarti spesso stanca anche dopo una notte di sonno apparentemente normale?,Affaticamento; Squilibrio ormonale,Squilibri ormonali,Ormoni,Endocrinologo,0.7,0.82
+END_E37,Endocrinologia,E37,Noti che i tuoi capelli cadono molto o si assottigliano nel tempo?,Perdita di capelli; Squilibrio ormonale,Squilibri ormonali,Ormoni,Endocrinologo,0.8,0.78
+END_E38,Endocrinologia,E38,"Ti senti gonfia/o senza motivo, soprattutto nella zona dell’addome?",Gonfiore addominale; Squilibrio ormonale,Squilibri ormonali,Ormoni,Endocrinologo,0.7,0.78
+END_E39,Endocrinologia,E39,Hai mai avuto fratture ossee anche per piccoli traumi o cadute banali?,Fratture ossee; Osteoporosi,Ossa e metabolismo del calcio,Ormoni,Endocrinologo,0.85,0.81
+END_E40,Endocrinologia,E40,Noti dolore alle articolazioni o rigidità muscolare frequente?,Dolore articolare; Rigidità muscolare,Ossa e metabolismo del calcio,Ormoni,Endocrinologo,0.75,0.78
+END_E41,Endocrinologia,E41,Hai mai ricevuto diagnosi di osteoporosi o osteopenia?,Osteoporosi; Osteopenia,Ossa e metabolismo del calcio,Ormoni,Endocrinologo,0.9,0.74
+END_E44,Endocrinologia,E44,Hai difficoltà a rimanere incinta anche dopo diversi tentativi?,Infertilità; Problemi ovulatori,Fertilità,Ormoni,Endocrinologo,0.9,0.81
+END_E45,Endocrinologia,E45,Hai mai avuto diagnosi di infertilità senza una causa chiara?,Infertilità inspiegata,Fertilità,Ormoni,Endocrinologo,0.85,0.72
+END_E46,Endocrinologia,E46,Ti hanno mai parlato di problemi legati all’ovulazione?,Problemi ovulatori,Fertilità,Ormoni,Endocrinologo,0.85,0.73
+END_E47,Endocrinologia,E47,Stai cercando di concepire e vuoi capire se ci sono problemi ormonali da risolvere?,Infertilità; Squilibrio ormonale,Fertilità,Ormoni,Endocrinologo,0.9,0.8
+END_E48,Endocrinologia,E48,Hai mai avuto un aborto spontaneo senza una spiegazione precisa?,Aborto spontaneo,Fertilità,Ormoni,Endocrinologo,0.85,0.74
+END_E49,Endocrinologia,E49,Hai provato molte diete diverse ma non riesci a perdere peso o lo riprendi velocemente?,Metabolismo lento; Sindrome metabolica,Disturbi metabolici,Ormoni,Endocrinologo,0.8,0.77
+END_E50,Endocrinologia,E50,"Noti un aumento di peso rapido e inspiegabile, soprattutto nell’area addominale?",Aumento di peso; Sindrome metabolica,Disturbi metabolici,Ormoni,Endocrinologo,0.85,0.79
+END_E51,Endocrinologia,E51,Hai mai notato un eccesso di fame incontrollabile in alcuni momenti della giornata?,Fame incontrollabile; Disturbi metabolici,Disturbi metabolici,Ormoni,Endocrinologo,0.8,0.8
+END_E52,Endocrinologia,E52,Hai familiarità con problemi metabolici o diabete?,Diabete; Sindrome metabolica,Disturbi metabolici,Ormoni,Endocrinologo,0.75,0.78
+END_E53,Endocrinologia,E53,Hai mai avuto problemi legati al metabolismo lento o a difficoltà nel mantenere energia costante durante la giornata?,Metabolismo lento; Stanchezza cronica,Disturbi metabolici,Ormoni,Endocrinologo,0.75,0.78
+GYN_G1,Ginecologia,G1,Come vanno le tue mestruazioni?,Mestruazioni,Ciclo mestruale,Inizio triage,Ginecologia,TBD,TBD
+GYN_G2,Ginecologia,G2,"Ti capita che il ciclo salti per più di un mese, senza essere incinta?",Mestruazioni; Amenorrea; Ciclo irregolare,Ciclo mestruale,Irregolarità,Ginecologia,TBD,TBD
+GYN_G3,Ginecologia,G3,Hai meno di 40 anni e il tuo ciclo è diventato irregolare o è scomparso?,Mestruazioni; Amenorrea; Menopausa precoce,Menopausa precoce,Ormoni,Ginecologia,0.85,TBD
+GYN_G4,Ginecologia,G4,"Hai notato cambiamenti nel tuo ciclo mestruale, come ritardi frequenti o cicli molto brevi?",Ciclo irregolare; Menorragia; Amenorrea,Ciclo mestruale,Irregolarità,Ginecologia,0.8,TBD
+GYN_G5,Ginecologia,G5,Hai cicli che durano molti giorni (oltre 7) o perdite anche lontano dal ciclo?,Menorragia; Spotting,Ciclo mestruale,Irregolarità,Ginecologia,0.75,TBD
+GYN_G6,Ginecologia,G6,Hai cicli mestruali molto abbondanti o prolungati che ti causano affaticamento o anemia?,Mestruazioni abbondanti; Menorragia; Fibroma,Malattie invisibili,Menorragia,Ginecologia,0.8,TBD
+GYN_G7,Ginecologia,G7,"Quando ti vengono le mestruazioni, sono molto scarse?",Mestruazioni; Ipomenorrea,Ciclo mestruale,Irregolarità,Ginecologia,TBD,TBD
+GYN_G8,Ginecologia,G8,"Hai mai avuto dolore molto intenso durante le mestruazioni, al punto da limitare le tue attività quotidiane?",Dismenorrea; Dolore mestruale,Ciclo mestruale,Dolore,Ginecologia,0.85,TBD
+GYN_G9,Ginecologia,G9,"Hai notato prurito, bruciore o perdite vaginali anomale?",Infezioni vaginali; Candida; Vaginosi,Salute vaginale,Infezioni,Ginecologia,0.8,TBD
+GYN_G10,Ginecologia,G10,Hai dolore o fastidio durante i rapporti sessuali?,Dispareunia; Dolore sessuale,Salute sessuale,Dolore,Ginecologia,0.8,TBD
+GYN_G11,Ginecologia,G11,Hai mai avuto diagnosi di infezioni trasmesse sessualmente (ITS)?,Infezioni sessuali; HPV; Chlamydia,Salute sessuale,Infezioni,Ginecologia,0.85,TBD
+GYN_G12,Ginecologia,G12,Stai cercando di rimanere incinta e hai difficoltà?,Infertilità; PCOS,Fertilità,Ormoni,Ginecologia,0.9,TBD
+GYN_G13,Ginecologia,G13,Hai mai avuto un aborto spontaneo e vuoi capire se ci sono cause ginecologiche?,Aborto spontaneo; Infertilità,Fertilità,Problemi ginecologici,Ginecologia,0.85,TBD
+GYN_G14,Ginecologia,G14,Sei incinta e desideri monitorare la tua gravidanza?,Gravidanza; Monitoraggio,Gravidanza,Monitoraggio,Ginecologia,0.9,TBD
+GYN_G15,Ginecologia,G15,Hai dolori o problemi durante la gravidanza che vorresti discutere?,Dolore in gravidanza; Complicazioni,Gravidanza,Dolore,Ginecologia,0.85,TBD
+GYN_G16,Ginecologia,G16,Hai difficoltà o dolore durante l’allattamento?,Dolore allattamento; Problemi allattamento,Post-partum,Allattamento,Ginecologia,0.75,TBD
+GYN_G17,Ginecologia,G17,Hai mai fatto un Pap test o un HPV test e vuoi discutere i risultati?,Pap test; HPV; Screening,Screening,Prevenzione,Ginecologia,0.8,TBD
+GYN_G18,Ginecologia,G18,Vuoi ricevere consigli sui metodi contraccettivi?,Contraccezione; Metodi contraccettivi,Prevenzione,Contraccezione,Ginecologia,0.85,TBD
+GYN_G19,Ginecologia,G19,"Hai sintomi come vampate di calore, sudorazione notturna o secchezza vaginale?",Menopausa; Squilibrio ormonale,Menopausa,Ormoni,Ginecologia,0.8,TBD
+GYN_G20,Ginecologia,G20,Hai notato cambiamenti nel desiderio sessuale o dolore durante i rapporti?,Libido; Dolore sessuale,Menopausa,Sessualità,Ginecologia,0.75,TBD
+GYN_G21,Ginecologia,G21,Hai dolore cronico nella zona pelvica che non migliora con antidolorifici comuni?,Dolore pelvico; Endometriosi; Vulvodinia,Malattie invisibili,Dolore cronico,Ginecologia,0.9,TBD
+GYN_G22,Ginecologia,G22,Hai mai ricevuto diagnosi di endometriosi o sospetti di averla per via del dolore mestruale intenso?,Endometriosi; Dolore mestruale,Malattie invisibili,Endometriosi,Ginecologia,0.9,TBD
+GYN_G23,Ginecologia,G23,Hai dolore o bruciore persistente nell’area vaginale senza una causa evidente?,Vulvodinia; Dolore vaginale,Malattie invisibili,Vulvodinia,Ginecologia,0.85,TBD
+GYN_G24,Ginecologia,G24,Hai mai ricevuto diagnosi di fibroma o sospetti di averlo per via di cicli mestruali abbondanti o dolore?,Fibroma; Dolore mestruale,Malattie invisibili,Fibroma,Ginecologia,0.85,TBD
+GYN_G25,Ginecologia,G25,"Hai sintomi come vampate di calore, sudorazione notturna o secchezza vaginale anche se non sei in menopausa?",Squilibrio ormonale; Menopausa precoce,Menopausa precoce,Ormoni,Ginecologia,0.8,TBD
+GYN_G26,Ginecologia,G26,Hai cambiamenti nel desiderio sessuale o dolore durante i rapporti che pensi possano essere collegati agli ormoni?,Dolore sessuale; Squilibrio ormonale,Menopausa precoce,Sessualità,Ginecologia,0.75,TBD
+GYN_G27,Ginecologia,G27,Hai problemi mestruali legati a sindrome dell’ovaio policistico (PCOS)?,PCOS; Irregolarità mestruale,Fertilità,Problemi ormonali,Ginecologia,0.9,TBD
